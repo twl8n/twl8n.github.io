@@ -11,7 +11,7 @@ stoneware. Tom's pieces are primarily porcelain, influenced by the deep history 
 
 Unless noted, all our pottery is dishwasher safe and microwave safe. 
 
-You can buy our potter at Village Antiques and Cafe in Lovingston, Virginia.
+You can buy our pottery at Village Antiques and Cafe in Lovingston, Virginia.
 
 Village Antiques and Cafe\
 605 Front St.\
