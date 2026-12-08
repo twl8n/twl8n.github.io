@@ -15,6 +15,8 @@ stoneware. Tom's pieces are primarily porcelain, influenced by the deep history 
 
 ![Tom porcelain cups, green rim](/image/IMG_6021.JPG)
 
-![](/image/IMG_1442.JPG)
+![Abby ceramic house numbers](/image/IMG_8703.JPG)
 
-![](/image/IMG_1443.JPG)
+![Tom mugs in the studio](/image/IMG_8737.JPG)
+
+![Abby mugs on a shelf](/image/IMG_8898.JPG)
